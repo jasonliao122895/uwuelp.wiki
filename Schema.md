@@ -32,6 +32,7 @@
 |-------------|----------|-----------------------|
 | id          | integer  | not null, primary key |
 | author_id   | integer  | not null              |
+| business_id | integer  | not null              |
 | body        | text     | not null              |
 | rating      | integer  | not null              |
 
