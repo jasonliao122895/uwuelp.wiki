@@ -6,6 +6,8 @@
 | `fname`           | string   | not null              |
 | `lname`           | string   | not null              |
 | `uwuelite`        | boolean  | optional              |
+| `friends`         | integer  | not null              |
+| `photos`          | integer  | not null              |
 | `email`           | string   | not null              |
 | `zipcode`         | integer  | not null              |
 | `birth_month`     | integer  | optional              |
