@@ -15,10 +15,11 @@ UwUelp, a Yelp clone, is a web application that allows users to look up business
 * Logged in users can write reviews on business pages
 * Logged in users can edit existing reviews
 
-### 4. Reviews/Ratings ( 2 Days )
+### 4. Reviews/Ratings - CRUD ( 2 Days )
 * Reviews/Ratings can be written by users that are logged in
 * Reviews/Ratings can be updated by the user who wrote it
 * Reviews/Ratings can be deleted by the user who wrote it
+* Reviews/Ratings can be see by other users
 
 ### 5. Search/Filter ( 2 Days )
 * Users can search for businesses and view its page.
