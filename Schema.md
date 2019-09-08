@@ -28,8 +28,8 @@
 | `state`       | string   | not null              |
 | `zipcode`     | integer  | not null              |
 | `description` | text     | not null              |
-| `open_hour    | string   | not null              |
-| `closing_hour | string   | not null              |
+| `open_hour`   | string   | not null              |
+| `closing_hour`| string   | not null              |
 | `latitude`    | float    | not null              |
 | `longitude`   | float    | not null              |
 | `phone`       | string   | not null, unique      |
