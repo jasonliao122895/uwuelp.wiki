@@ -16,7 +16,7 @@
 | `password_digest` | string   | not null              |
 | `session_token`   | string   | not null              |
 * index on `email, session_token, unique: true`
-* `users` has_many `reviews, mark, image`
+* `users` has_many `reviews, marks`
 
 # **`Businesses`**
 | column_name   | datatype | detail                |
@@ -58,11 +58,11 @@
 * `reviews` has_many `marks`
 
 # **`Categories`**
-| column_name | datatype | detail                         |
-|-------------|----------|--------------------------------|
-| id          | integer  | not null, primary key          |
-| category    | string   | not null                       |
-| business_id | integer  | not null, indexed, foreign key |
+| column_name   | datatype | detail                         |
+|---------------|----------|--------------------------------|
+| id            | integer  | not null, primary key          |
+| `category`    | integer  | not null                       |
+| `business_id` | integer  | not null, indexed, foreign key |
 * index on `business_id`
 * `business_id` references `businesses`
 
@@ -77,12 +77,12 @@
 * `category_id` references `categories`
 
 # **`Mark`**
-| column_name | datatype | detail                         |
-|-------------|----------|--------------------------------|
-| id          | integer  | not null, primary key          |
-| review_id   | integer  | not null, indexed, foreign key |
-| user_id     | integer  | not null, indexed, foreign key |
-| mark_type   | string   | not null                       |
+| column_name   | datatype | detail                         |
+|---------------|----------|--------------------------------|
+| `id`          | integer  | not null, primary key          |
+| `review_id`   | integer  | not null, indexed, foreign key |
+| `user_id`     | integer  | not null, indexed, foreign key |
+| `mark_type `  | string   | not null                       |
 * index in `review_id, user_id`
 * `user_id` references `users`
 * `review_id` references `reviews`
