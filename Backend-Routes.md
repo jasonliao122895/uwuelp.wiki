@@ -14,8 +14,8 @@
 * `POST /api/businesses` - creates a business
 
 ### `reviews`
-* `GET` /api/businesses/:business_id/reviews - returns all the reviews for a business
-* `POST` /api/businesses/:business_id/reviews - creates a review
-* `PATCH` /api/businesses/:business_id/reviews/:review_id - updates a review
-* `DELETE` /api/businesses/:business_id/reviews/:review_id - deletes a review
+* `GET /api/businesses/:business_id/reviews` - returns all the reviews for a business
+* `POST /api/businesses/:business_id/reviews` - creates a review
+* `PATCH /api/businesses/:business_id/reviews/:review_id` - updates a review
+* `DELETE /api/businesses/:business_id/reviews/:review_id` - deletes a review
 
