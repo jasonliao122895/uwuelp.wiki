@@ -1,4 +1,4 @@
-# **`Users`**
+# **`users`**
 
 | column_name       | datatype | detail                |
 |-------------------|----------|-----------------------|
@@ -18,7 +18,7 @@
 * index on `email, session_token, unique: true`
 * `users` has_many `reviews, marks`
 
-# **`Businesses`**
+# **`businesses`**
 | column_name   | datatype | detail                |
 |---------------|----------|-----------------------|
 | `id`          | integer  | not null, primary key |
@@ -45,7 +45,7 @@
 | `wifi`        | string   | not null              |
 * `businesses` has_many `reviews`
 
-# **`Reviews`**
+# **`reviews`**
 | column_name   | datatype | detail                |
 |---------------|----------|-----------------------|
 | `id`          | integer  | not null, primary key |
@@ -60,7 +60,7 @@
 * `reviews` has_many `marks`
 
 
-# **`Mark`**
+# **`mark`**
 | column_name   | datatype | detail                         |
 |---------------|----------|--------------------------------|
 | `id`          | integer  | not null, primary key          |
