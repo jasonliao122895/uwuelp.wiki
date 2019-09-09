@@ -34,22 +34,21 @@
         id: 1,
         fname: "Luffy",
         lname: "Monkey",
-        reviewIds: [2, 3],
-        profPicId: 1
+        reviewIds: [2, 3] 
       },
       2: {
         id: 2,
         fname: "Sasuke",
         lname: "Uchiha",
-        reviewIds: [],
-        profPicId: 2
+        reviewIds: []
+         
       },
       3: {
         id: 3,
         fname: "Kurosaki",
         lname: "Ichigo",
-        reviewIds: [1],
-        profPicId: 3
+        reviewIds: [1]
+        
       },
     },
     businesses: {
@@ -60,13 +59,23 @@
         city: "San Francisco",
         state: "CA",
         zipcode: "94122",
+        category: 'Restaurant',
+        sub_category: 'Chinese',
+        description: "A place where ninja live.",
+        open_hour: "9:00AM",
+        closing_hour: "9:00PM",
+        latitude: 30.431,
+        longitude: -120.112,
         phone: "111-121-1111",
         website: "leafuwu.com",
-        priceRange: "bougie",
-        latitude: 30.431,
-        longitude: 130.112,
-        reviewIds: [],
-        categoryIds: [1]
+        priceRange: "Ultra High-End",
+        parking: "Street",
+        takeout: "Yes",
+        noise_level: "High",
+        accept_card: "Yes",
+        cater: "Yes",
+        wifi: "No",
+        reviewIds: []
       },
       2: {
         id: 2,
@@ -75,13 +84,23 @@
         city: "San Francisco",
         state: "CA",
         zipcode: "94122",
+        category: 'Boba',
+        sub_category: null,
+        description: "A place where ninja live.",
+        open_hour: "9:00AM",
+        closing_hour: "9:00PM",
+        latitude: 31.431,
+        longitude: -120.112,
         phone: "111-111-1112",
         website: "houseuwu.com",
-        priceRange: "moderate",
-        latitude: 30.431,
-        longitude: 150.112,
-        reviewIds: [1, 2],
-        categoryIds: [1, 2]
+        priceRange: "Pricey",
+        parking: "Street",
+        takeout: "Yes",
+        noise_level: "High",
+        accept_card: "Yes",
+        cater: "Yes",
+        wifi: "No",
+        reviewIds: [1, 2]
       },
       3: {
         id: 3,
@@ -90,26 +109,25 @@
         city: "San Francisco",
         state: "CA",
         zipcode: "94122",
+        category: 'Restaurant',
+        sub_category: 'Desert',
+        description: "A place where ninja live.",
+        open_hour: "9:00AM",
+        closing_hour: "9:00PM",
+        latitude: 30.431,
+        longitude: -120.112,
         phone: "111-111-1111",
         website: "clownuwu.com",
-        priceRange: "cheap",
-        latitude: 30.431,
-        longitude: 120.112,
-        reviewIds: [3],
-        categoryIds: [1]
+        priceRange: "Inexpensive",
+        parking: "Street",
+        takeout: "Yes",
+        noise_level: "Low",
+        accept_card: "No",
+        cater: "Yes",
+        wifi: "No",
+        reviewIds: 
+        reviewIds: [3]
       },
-    },
-    categories: {
-      1: {
-        id: 1,
-        category: "Chinese",
-        businessIds: [1, 2, 3]
-      },
-      2: {
-        id: 2,
-        category: "Boba",
-        businessIds: [2]
-      }
     },
     Marks: {
       1: {
@@ -129,28 +147,6 @@
         userId: 1,
         reviewId: 1,
         markType: "Funny"
-      }
-    },
-    images: {
-      1: {
-        id: 1,
-        businessId: 1,
-        imgUrl: "/pics/lala.jpg",
-        userId: 1
-      }
-    },
-    profilePics: {
-      1: {
-        id: 1,
-        img_url "/pics/luffy.jpg"
-      },
-      2: {
-        id: 2,
-        img_url "/pics/sasuke.jpg"
-      },
-      3: {
-        id: 3,
-        img_url "/pics/ichigo.jpg"
       }
     },
     ui: {
