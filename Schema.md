@@ -27,6 +27,8 @@
 | `city`        | string   | not null, index       |
 | `state`       | string   | not null              |
 | `zipcode`     | integer  | not null              |
+| `category`    | string   | not null              |
+| `sub_category`| string   |                       |
 | `description` | text     | not null              |
 | `open_hour`   | string   | not null              |
 | `closing_hour`| string   | not null              |
@@ -41,7 +43,7 @@
 | `accept_card` | string   | not null              |
 | `cater`       | string   | not null              |
 | `wifi`        | string   | not null              |
-* `businesses` has_many `reviews, categories, images`
+* `businesses` has_many `reviews`
 
 # **`Reviews`**
 | column_name   | datatype | detail                |
@@ -57,24 +59,6 @@
 * `reviews` belongs_to `users` and `businesses`
 * `reviews` has_many `marks`
 
-# **`Categories`**
-| column_name   | datatype | detail                         |
-|---------------|----------|--------------------------------|
-| id            | integer  | not null, primary key          |
-| `category`    | integer  | not null                       |
-| `business_id` | integer  | not null, indexed, foreign key |
-* index on `business_id`
-* `business_id` references `businesses`
-
-# **`Categorizing`**
-| column_name   | datatype | detail                         |
-|---------------|----------|--------------------------------|
-| `id`          | integer  | not null, primary key          |
-| `category_id` | string   | not null                       |
-| `business_id` | integer  | not null, indexed, foreign key |
-* index on `business_id, category_id` 
-* `business_id` references `businesses`
-* `category_id` references `categories`
 
 # **`Mark`**
 | column_name   | datatype | detail                         |
