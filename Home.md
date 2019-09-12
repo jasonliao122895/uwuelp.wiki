@@ -2,7 +2,7 @@ Welcome to the UwUelp wiki!
 
 # UwUelp Design Documents
 
-[UwUelp Live](https://github.com/jasonliao122895/uwuelp/wiki/ "UwUelp Homepage")
+[UwUelp Live](https://uwuelp.herokuapp.com "UwUelp Homepage")
 
 * [MVP List](https://github.com/jasonliao122895/uwuelp/wiki/MVP-List "UwUelp Homepage")
 * [Schema](https://github.com/jasonliao122895/uwuelp/wiki/Schema "UwUelp Homepage")
